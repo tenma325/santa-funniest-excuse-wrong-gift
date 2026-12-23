@@ -37,6 +37,11 @@ def winning_gift(tally: dict[str, int]) -> str:
     return max(tally, key=tally.get)
 
 
+def socks_carry_bikes(line: str) -> bool:
+    """Confirm the consolation socks do at least picture a bike."""
+    return "tiny bikes" in line
+
+
 def render_entry() -> str:
     """Collapse the excuse to exactly one line of text."""
     return " ".join(ENTRY.split())
@@ -49,6 +54,7 @@ def main() -> None:
     votes = tally_reindeer_votes(["socks", "socks", "bike", "socks"])
     print(f"wrote {OUTPUT_PATH} ({len(line)} characters)")
     print(f"reindeer tally: {votes}; winning gift: {winning_gift(votes)}")
+    print(f"socks carry tiny bikes: {socks_carry_bikes(line)}")
 
 
 if __name__ == "__main__":
