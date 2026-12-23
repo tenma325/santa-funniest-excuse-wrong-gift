@@ -37,6 +37,12 @@ Democracy is messy, and Christmas morning is where it shows.
   herd actually elected.
 - `LICENSE` — MIT license for the code in this repository.
 
+## Election night at the North Pole
+
+Turnout was nine reindeer, the campaign lasted one evening, and
+the losing candidate was a bicycle. Timmy may appeal next year,
+but precedent is precedent, and the socks are already knitted.
+
 ## Running it
 
 ```bash
